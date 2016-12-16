@@ -28,6 +28,7 @@ The Spred Media Service will ping the answer on your socket event named **auth_a
 ### Step 3
 
 You will get the following answer \:
+
 `
 {
    status: This is the status of the auth request -> accepted or rejected,
