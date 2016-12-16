@@ -16,12 +16,12 @@ On connection you will receive an event called **auth_request**. This is the eve
 
 To complete it, you need to answer on the event **auth_answer** with the following payload \:
 
-`
+```
 {
    token: the token that you get from Spred REST API,
    sdpOffer: The SDP Offer you get from Kurento
 }
-`
+```
 
 The Spred Media Service will ping the answer on your socket event named **auth_answer**.
 
@@ -29,14 +29,14 @@ The Spred Media Service will ping the answer on your socket event named **auth_a
 
 You will get the following answer \:
 
-`
+```
 {
    status: This is the status of the auth request -> accepted or rejected,
    sdpAnswer (when accepted): This is the SDP Answer needed by Kurento,
    user (when accepted): This is your user pseudo,
    message (when rejected): Error message
 }
-`
+```
 
 Just connect the SDP Answer to an Kurento WebRTC Peer and you're good to go.
 
